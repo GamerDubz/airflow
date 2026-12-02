@@ -1,0 +1,15 @@
+{
+  "name": "apache-airflow",
+  "owner": {
+    "name": "Apache Airflow",
+    "url": "https://airflow.apache.org/"
+  },
+  "description": "Agent skills for authoring Dags, running Airflow tests, working with providers, and setting up the Airflow contributor environment.",
+  "plugins": [
+    {
+      "name": "airflow",
+      "source": "./",
+      "description": "Skills for developing and contributing to Apache Airflow: Task SDK Dag authoring, Breeze/uv testing, provider packages, and local contributor setup."
+    }
+  ]
+}

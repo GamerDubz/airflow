@@ -68,6 +68,7 @@ Use Airflow to author workflows (Dags) that orchestrate tasks. The Airflow sched
 - [Base OS support for reference Airflow images](#base-os-support-for-reference-airflow-images)
 - [Approach to dependencies of Airflow](#approach-to-dependencies-of-airflow)
 - [Contributing](#contributing)
+- [Agent skills plugin](#agent-skills-plugin)
 - [Community standards](#community-standards)
 - [Voting Policy](#voting-policy)
 - [Who uses Apache Airflow?](#who-uses-apache-airflow)
@@ -431,6 +432,15 @@ If you can't wait to contribute, and want to get started asap, check out the [co
 Official Docker (container) images for Apache Airflow are described in [images](https://github.com/apache/airflow/blob/main/dev/breeze/doc/ci/02_images.md).
 
 <!-- END Contributing, please keep comment here to allow auto update of PyPI readme.md -->
+
+## Agent skills plugin
+
+This repository ships an agent-skills marketplace entry in `.agents/plugins/marketplace.json`
+with skills under `skills/` (Dag authoring, contributor setup, tests, providers). Any agent that
+supports that marketplace layout can load the `airflow` plugin from a checkout. For Claude Code:
+`claude plugin marketplace add apache/airflow` then `claude plugin install airflow@apache-airflow`.
+For Codex, add `apache/airflow` as a marketplace and enable `airflow@apache-airflow`. See
+`.codex-plugin/plugin.json` and `.claude-plugin/` for the Codex and Claude manifests.
 
 ## Community standards
 

@@ -1,0 +1,23 @@
+ <!-- SPDX-License-Identifier: Apache-2.0
+      https://www.apache.org/licenses/LICENSE-2.0 -->
+
+{
+  "name": "apache-airflow",
+  "interface": {
+    "displayName": "Apache Airflow"
+  },
+  "plugins": [
+    {
+      "name": "airflow",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    }
+  ]
+}

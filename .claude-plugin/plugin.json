@@ -1,0 +1,22 @@
+{
+  "name": "airflow",
+  "version": "0.1.0",
+  "description": "Agent skills for developing and contributing to Apache Airflow: Task SDK Dag authoring, Breeze and uv testing, provider packages, and local contributor setup.",
+  "author": {
+    "name": "Apache Airflow",
+    "url": "https://airflow.apache.org/"
+  },
+  "homepage": "https://airflow.apache.org/",
+  "repository": "https://github.com/apache/airflow",
+  "license": "Apache-2.0",
+  "keywords": [
+    "airflow",
+    "apache-airflow",
+    "dag",
+    "orchestration",
+    "task-sdk",
+    "breeze",
+    "providers"
+  ],
+  "skills": "./skills/"
+}

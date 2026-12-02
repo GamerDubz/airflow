@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json.schemastore.org/codex-plugin.json",
+  "name": "airflow",
+  "version": "0.1.0",
+  "description": "Agent skills for developing and contributing to Apache Airflow: Task SDK Dag authoring, Breeze and uv testing, provider packages, and local contributor setup.",
+  "author": {
+    "name": "Apache Airflow",
+    "url": "https://airflow.apache.org/"
+  },
+  "homepage": "https://airflow.apache.org/",
+  "repository": "https://github.com/apache/airflow",
+  "license": "Apache-2.0",
+  "keywords": [
+    "airflow",
+    "apache-airflow",
+    "dag",
+    "orchestration",
+    "task-sdk",
+    "breeze",
+    "providers"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Apache Airflow",
+    "shortDescription": "Skills for Airflow Dag authoring, testing, providers, and contributor setup.",
+    "longDescription": "Helps coding agents work in the Apache Airflow monorepo and author modern Dags. Covers Task SDK Dag and task patterns (airflow.sdk), running tests with uv and Breeze, provider package layout, and the standard contributor toolchain (prek, Breeze, AGENTS.md conventions). Prefer these skills over guessing CLI flags or import paths.",
+    "developerName": "Apache Airflow",
+    "category": "Coding",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://airflow.apache.org/",
+    "logo": "./assets/logo.png",
+    "brandColor": "#017CEE",
+    "defaultPrompt": [
+      "Author a TaskFlow Dag with the Airflow Task SDK",
+      "Run the right uv or breeze tests for my changed files",
+      "Set up the Airflow contributor environment with prek and Breeze",
+      "Add or change something in an Airflow provider package"
+    ]
+  }
+}
